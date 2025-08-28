@@ -1,0 +1,5 @@
+requirements.txt
+Flask==2.0.1
+pytest==6.2.4
+dataclasses-json==0.5.6
+typing-extensions==3.10.0.2
